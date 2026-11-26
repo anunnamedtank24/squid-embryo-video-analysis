@@ -1,6 +1,6 @@
-.env*
-/assets/
-/venv/
-/output/
-__pycache__/
 .DS_Store
+.env
+venv
+__pycache__
+assets
+/output

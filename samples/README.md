@@ -1,3 +1,5 @@
+<font face="menlo">
+
 ### SAMPLES
 samples.zip 是 samples/output/202605211317_202605211359 的壓縮。
 為 2026/05/21 13:17～13:59（共 43 分鐘）左下角的烏賊的結果：
@@ -9,6 +11,7 @@ samples.zip 是 samples/output/202605211317_202605211359 的壓縮。
 此為 202605211317 ~ 202605211359 的結果
 
 在本地路徑為
+```text
 project/
 ├── assets/2026052122/2026052113/
 │   ├── 17{...}.mp4
@@ -20,8 +23,11 @@ project/
 │   └── part_5.5/
 └── samples
     └──output
+```
 
 再執行
 cd project
 mkdir -p samples/output/
 cp -r output/202605211317_202605211359/ samples/output/202605211317_202605211359
+
+<font>
