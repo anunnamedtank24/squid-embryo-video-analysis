@@ -1,0 +1,8 @@
+.DS_Store
+.env
+.vscode
+venv
+__pycache__
+/assets
+/output
+NOTE.md
